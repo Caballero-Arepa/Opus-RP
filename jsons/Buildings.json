@@ -326,9 +326,28 @@
 		"name": "Water City",
     	"uniqueTo": "Belias",
 		"cost": 0,
-		"uniques": ["Must be next to [Water]","[+5]% growth [in this city]","Automatically built in all cities where it is buildable","Destroyed when the city is captured","Unsellable","Will not be displayed in Civilopedia",
-		"[+20]% growth [in all cities] <within [2] tiles of a [{Water} {Jungle}]> <before turn number [33]>",
-		"Free [Warrior] appears <once> <in [Capital] cities> <before turn number [24]>"]
+		"uniques": [
+			"Must be next to [Water]","[+5]% growth [in this city]","Automatically built in all cities where it is buildable","Destroyed when the city is captured","Unsellable","Will not be displayed in Civilopedia",]
+	},
+	{
+		"name": "Water City II",
+    	"uniqueTo": "Belias",
+		"cost": 0,
+		"uniques": [
+			"Automatically built in all cities where it is buildable","Destroyed when the city is captured","Unsellable","Will not be displayed in Civilopedia",
+			"Only available <within [2] tiles of a [Water]> <within [2] tiles of a [Vegetation]>",
+			"[+20]% growth [in this city] <before turn number [34]>"
+		]
+	},
+	{
+		"name": "Free Warrior",
+    	"uniqueTo": "Belias",
+		"cost": 0,
+		"uniques": [
+			"Destroyed when the city is captured","Unsellable","Will not be displayed in Civilopedia",
+			"Only available <in [Capital] cities>",
+			"Free [Warrior] appears"
+		]
 	},
 	//temp
 	{
