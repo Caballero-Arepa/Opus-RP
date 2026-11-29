@@ -350,10 +350,4 @@
 		]
 	},
 	//temp
-	{
-		"name": "Gandalf's Terraforming",
-    	"uniqueTo": "Gandalf",
-		"cost": 0,
-		"uniques": ["Destroyed when the city is captured","Limited to [1] per Civilization","Free [Landlord] appears","Unsellable","Will not be displayed in Civilopedia"]
-	},
 ]
