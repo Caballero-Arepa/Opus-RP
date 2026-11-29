@@ -24,9 +24,6 @@
 		"uniques": [
 			"No Sight",
 			"Unbuildable", "Cannot be purchased",
-			"Turn this tile into a [Shallow Waters] tile <for [Gandalf] Civilizations> <in [{Featureless} {Plains}] tiles> <for [1] movement> <hidden from users>",
-			"Turn this tile into a [Hill] tile <for [Gandalf] Civilizations> <in [{Featureless} {Plains}] tiles> <by consuming this unit> <hidden from users>",
-			"Turn this tile into a [Plains] tile <for [Gandalf] Civilizations> <in [{Featureless} {Coast}] tiles> <with [2] to [6] neighboring [Land] tiles> <by consuming this unit> <hidden from users>",
 		],
 		"hurryCostModifier": 20
 	},
@@ -49,7 +46,9 @@
 		"cost": 70,
 		"requiredTech": "The Wheel",
 		"uniques": [
-			"Requires at least [2] population", "Unbuildable", "Cannot be purchased", "Shown while unbuildable"
+			"No Sight",
+			"Unbuildable", "Cannot be purchased",
+			"Will not be displayed in Civilopedia",
 			],
 		"hurryCostModifier": 20
 	},
@@ -69,7 +68,6 @@
 	},
 
 	//Base
-
 	{
 		"name": "Settler",
 		"unitType": "Civilian",
