@@ -41,7 +41,7 @@
         "religiousPressureAdjacentCity": 6,
         "peaceDealDuration": 10,
         "dealDuration": 30,
-        "startYear": -4000,
+        "startYear": 0,
         "turns": [
             {"yearsPerTurn":  0.25, "untilTurn": 750},
         ]
