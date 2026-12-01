@@ -139,6 +139,7 @@
 			"[Warrior] units gain the [Cover I] promotion <when number of [turns] is less than [32]> <hidden from users>",
 			"[Scout] units gain the [Cover I] promotion <when number of [turns] is less than [32]> <hidden from users>",
 			"[Scout] units gain the [Cover I] promotion <upon turn end> <when number of [turns] is equal to [11]> <hidden from users>",
+			"[Gold] cost of purchasing [Warrior] units [-100]% <when number of [turns] is equal to [25]> <hidden from users>",
 			]
 		"cities": ["1", "2", "3", "These Are Not Placeholders"]
         "spyNames": ["Rodrigo Vivar","Gonzalo Fernández","Isabel Castilla", "Mateo Benítez","Hernando Soto", 
