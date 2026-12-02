@@ -5,7 +5,7 @@
 		"leaderName": "leader",
 	  	"style": "Arepino",
 		"outerColor": [1, 1, 1], //[238, 215, 181],
-		"innerColor": [238, 215. 181], //[119, 2, 23],
+		"innerColor": [238, 215, 181], //[119, 2, 23],
 	  
 		"uniqueName": "Mineral Exports",
 		"uniques": ["[+100]% [Gold] from every [Gold Ore]","[+100]% [Gold] from every [Silver]","[+100]% [Gold] from every [Gems]"],
