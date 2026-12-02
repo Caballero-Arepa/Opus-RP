@@ -3,7 +3,7 @@
   {
 		"name": "Firelord",
 		"leaderName": "leader",
-	  	"style": "Arepino",
+	  	"style": "Firelord",
 		"outerColor": [1, 1, 1], //[238, 215, 181],
 		"innerColor": [238, 215, 181], //[119, 2, 23],
 	  
@@ -15,7 +15,7 @@
   {
 		"name": "Doubloon",
 		"leaderName": "Joya Schmith",
-	  	"style": "Arepino",
+	  	"style": "Speng",
 		"outerColor": [68, 68, 68],
 		"innerColor": [26, 22, 22],
 		"startBias": ["Hill", "Plains"],
@@ -103,7 +103,7 @@
   {
 		"name": "Gandalf",
 		"leaderName": "Council of Evantisar",
-	  	"style": "Arepino",
+	  	"style": "Tovenaari",
 		"outerColor": [1, 1, 1],
 		"innerColor": [174, 49, 232],
 
@@ -172,7 +172,7 @@
   {
 		"name": "Puppyface",
 		"leaderName": "King of Sorrows",
-	  	"style": "Arepino",
+	  	"style": "Puppyface",
 		"outerColor": [1, 1, 1],
 		"innerColor": [11, 62, 189],
 	  
@@ -198,7 +198,7 @@
   {
 		"name": "Luis",
 		"leaderName": "Yuri Volkov",
-	  	"style": "Arepino",
+	  	"style": "Luis",
 		"outerColor": [1, 1, 1],
 		"innerColor": [163, 8, 34],
 
@@ -222,7 +222,7 @@
   {
 		"name": "OSpin",
 		"leaderName": "Väinämöinen",
-	  	"style": "Arepino",
+	  	"style": "OSpin",
 		"outerColor": [208, 245, 241],
 		"innerColor": [13, 181, 178],
 
@@ -235,7 +235,7 @@
   {
 		"name": "Really",
 		"leaderName": "Doctor Eggman",
-	  	"style": "Arepino",
+	  	"style": "Eggman",
 		"outerColor": [1, 1, 1],
 		"innerColor": [255, 32, 0],
 
@@ -260,7 +260,7 @@
   {
 		"name": "Ravignir",
 		"leaderName": "Möstenger",
-	  	"style": "Arepino",
+	  	"style": "Ravignir",
 		"outerColor": [39, 54, 84],
 		"innerColor": [225, 229, 232],
 
@@ -277,9 +277,9 @@
 	{
 		"name": "Tycer",
 		"leaderName": "Saint",
-	  	"style": "Arepino",
+	  	"style": "Tycer",
 		"outerColor": [1, 1, 1],
-		"innerColor": [119, 2, 23],
+		"innerColor": [242, 232, 211],
 
 		"startBias": ["Mountain"],
 	  
