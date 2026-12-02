@@ -16,7 +16,7 @@
 		"name": "Doubloon",
 		"leaderName": "Joya Schmith",
 	  	"style": "Arepino",
-		"outerColor": [254, 254, 254],
+		"outerColor": [68, 68, 68],
 		"innerColor": [26, 22, 22],
 		"startBias": ["Hill", "Plains"],
 		"uniqueName": "Greater Fortifications",
@@ -128,7 +128,7 @@
 	    "neutralHello": "Greetings from the lands of Cloudy skies.",
 	    "hateHello": "What?!",
 	    "tradeRequest": "Our tribe values fair exchange. Let us trade and ensure the prosperity of both our people.",
-		"outerColor": [1, 1, 1],
+		"outerColor": [165, 176, 194],
 		"innerColor": [39,126,205],
 		"startBias": ["Jungle"],
 		"uniqueName": "Weathering the storm",
@@ -261,8 +261,8 @@
 		"name": "Ravignir",
 		"leaderName": "Möstenger",
 	  	"style": "Arepino",
-		"outerColor": [1, 1, 1],
-		"innerColor": [119, 2, 23],
+		"outerColor": [39, 54, 84],
+		"innerColor": [225, 229, 232],
 
 		"startBias": ["Mountain"],
 	  
