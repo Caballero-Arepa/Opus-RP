@@ -3,9 +3,9 @@
   {
 		"name": "Firelord",
 		"leaderName": "leader",
-	  	"style": "Arepino",
-		"outerColor": [238, 215, 181],
-		"innerColor": [119, 2, 23],
+	  	"style": "Firelord",
+		"outerColor": [1, 1, 1], //[238, 215, 181],
+		"innerColor": [238, 215, 181], //[119, 2, 23],
 	  
 		"uniqueName": "Mineral Exports",
 		"uniques": ["[+100]% [Gold] from every [Gold Ore]","[+100]% [Gold] from every [Silver]","[+100]% [Gold] from every [Gems]"],
@@ -15,8 +15,8 @@
   {
 		"name": "Doubloon",
 		"leaderName": "Joya Schmith",
-	  	"style": "Arepino",
-		"outerColor": [254, 254, 254],
+	  	"style": "Speng",
+		"outerColor": [68, 68, 68],
 		"innerColor": [26, 22, 22],
 		"startBias": ["Hill", "Plains"],
 		"uniqueName": "Greater Fortifications",
@@ -27,7 +27,7 @@
 		"name": "Darko",
 		"leaderName": "Darko the Unifier",
 	  	"style": "Darkian",
-		"outerColor": [1, 1, 1],
+		"outerColor": [255, 255, 255],
 		"innerColor": [0, 75, 135],
 	    "startIntroPart1":"Ever since Emperor Darko I united the Arknian people under a single state, our civilization has rested upon one immutable order: The nobles' lot: the duty to rule. The priests' lot: the duty to teach. The commoners' lot: the duty to suffer for the glory of the Empire. From time immemorial, this ancient order has endured, unshaken by the passage of centuries. And so shall it endure for centuries yet to come, for such is our place in the grand design of the world.",
 	  	"declaringWar": "By the Emperor’s supreme mercy, you are granted twenty-four hours to lay down your arms. You would be wise to make good use of them.",
@@ -92,7 +92,7 @@
 		"name": "Phantom",
 		"leaderName": "Falix Remalus",
 	  	"style": "Aquarian",
-		"outerColor": [1, 1, 1],
+		"outerColor": [64, 224, 208],
 		"innerColor": [0, 0, 204],
 		"startBias": ["Mountain", "Coast"],
 		"uniqueName": "Jewels of Archipelagos",
@@ -103,7 +103,7 @@
   {
 		"name": "Gandalf",
 		"leaderName": "Council of Evantisar",
-	  	"style": "Arepino",
+	  	"style": "Tovenaari",
 		"outerColor": [1, 1, 1],
 		"innerColor": [174, 49, 232],
 
@@ -128,7 +128,7 @@
 	    "neutralHello": "Greetings from the lands of Cloudy skies.",
 	    "hateHello": "What?!",
 	    "tradeRequest": "Our tribe values fair exchange. Let us trade and ensure the prosperity of both our people.",
-		"outerColor": [1, 1, 1],
+		"outerColor": [165, 176, 194],
 		"innerColor": [39,126,205],
 		"startBias": ["Jungle"],
 		"uniqueName": "Weathering the storm",
@@ -172,7 +172,7 @@
   {
 		"name": "Puppyface",
 		"leaderName": "King of Sorrows",
-	  	"style": "Arepino",
+	  	"style": "Puppyface",
 		"outerColor": [1, 1, 1],
 		"innerColor": [11, 62, 189],
 	  
@@ -198,7 +198,7 @@
   {
 		"name": "Luis",
 		"leaderName": "Yuri Volkov",
-	  	"style": "Arepino",
+	  	"style": "Luis",
 		"outerColor": [1, 1, 1],
 		"innerColor": [163, 8, 34],
 
@@ -222,8 +222,8 @@
   {
 		"name": "OSpin",
 		"leaderName": "Väinämöinen",
-	  	"style": "Arepino",
-		"outerColor": [1, 1, 1],
+	  	"style": "OSpin",
+		"outerColor": [208, 245, 241],
 		"innerColor": [13, 181, 178],
 
 		"uniqueName": "Worship of the Old Gods",
@@ -235,7 +235,7 @@
   {
 		"name": "Really",
 		"leaderName": "Doctor Eggman",
-	  	"style": "Arepino",
+	  	"style": "Eggman",
 		"outerColor": [1, 1, 1],
 		"innerColor": [255, 32, 0],
 
@@ -260,9 +260,9 @@
   {
 		"name": "Ravignir",
 		"leaderName": "Möstenger",
-	  	"style": "Arepino",
-		"outerColor": [1, 1, 1],
-		"innerColor": [119, 2, 23],
+	  	"style": "Ravignir",
+		"outerColor": [39, 54, 84],
+		"innerColor": [225, 229, 232],
 
 		"startBias": ["Mountain"],
 	  
@@ -277,9 +277,9 @@
 	{
 		"name": "Tycer",
 		"leaderName": "Saint",
-	  	"style": "Arepino",
+	  	"style": "Tycer",
 		"outerColor": [1, 1, 1],
-		"innerColor": [119, 2, 23],
+		"innerColor": [242, 232, 211],
 
 		"startBias": ["Mountain"],
 	  
