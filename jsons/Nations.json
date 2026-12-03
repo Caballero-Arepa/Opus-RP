@@ -236,8 +236,8 @@
 		"name": "Really",
 		"leaderName": "Doctor Eggman",
 	  	"style": "Eggman",
-		"outerColor": [1, 1, 1],
-		"innerColor": [255, 32, 0],
+		"outerColor": [255, 32, 0],
+		"innerColor": [11, 0, 17],
 
 		"startBias": ["Plains","Coast"],
 	    "uniqueName": "Robot Army",
