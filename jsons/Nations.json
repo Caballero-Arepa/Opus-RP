@@ -138,8 +138,6 @@
 			
 			"[Warrior] units gain the [Cover I] promotion <when number of [turns] is less than [32]> <hidden from users>",
 			"[Scout] units gain the [Cover I] promotion <when number of [turns] is less than [32]> <hidden from users>",
-			"[Scout] units gain the [Cover I] promotion <upon turn end> <when number of [turns] is equal to [11]> <hidden from users>",
-			"[Gold] cost of purchasing [Warrior] units [-100]% <when number of [turns] is equal to [25]> <hidden from users>",
 			]
 		"cities": ["1", "2", "3", "These Are Not Placeholders"]
         "spyNames": ["Rodrigo Vivar","Gonzalo Fernández","Isabel Castilla", "Mateo Benítez","Hernando Soto", 
@@ -163,7 +161,7 @@
 		"uniqueText": "Land units may move immediately once bought. Receive free Shrine in capital at the beginning of the game and then in each of your cities after researching Philosophy. Receive a free Temple after researching Education",
 		"uniques": [
 			"[Land] units gain the [Crusader] promotion","Gain a free [Shrine] [in capital]","Gain a free [Shrine] [in all cities] <after discovering [Philosophy]>","Gain a free [Temple] [in all cities] <after discovering [Education]>",
-			"[Gold] cost of purchasing [{Military} {Land}] units [-66]% <hidden from users>",
+			"[+1] Movement <for [Settler] units> <when number of [turns] is equal to [29]> <hidden from users>",
 		],
 
 		"cities": ["Nikolina", "Pistis", "Paragogi", "Trofi", "Epistemi"
@@ -190,7 +188,6 @@
 		"uniques": [
 			"Receive a free Great Person at the end of every [Maya Long Count calendar cycle] (every 394 years), after researching [Theology]. Each bonus person can only be chosen once.",
 			"Once The Long Count activates, the year on the world screen displays as the traditional Mayan Long Count.",
-			"[+1 Faith] [in capital] <when number of [turns] is less than [24]> <hidden from users>",
 		],
 
 		"cities": ["The Best New City", "The Second Best City", "Okayish City", "Not The Best City", "Why Did We Build This City", "We Settled For This Settlement", "If We Must We Will Live Here", "The Third Best City", "Wolf Kennel", "Vacation Castle", "This City Needs No Name", "Dog Biscuit Storage", "We Miss The South", "Nowhere Else To Live"]
