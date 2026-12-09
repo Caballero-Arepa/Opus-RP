@@ -341,12 +341,14 @@
 	},
 	{
 		"name": "Free Warrior",
-    	"uniqueTo": "Belias",
+    	"uniqueTo": "HyperRed",
 		"cost": 0,
 		"uniques": [
 			"Destroyed when the city is captured","Unsellable","Will not be displayed in Civilopedia",
 			"Only available <in [Capital] cities>",
-			"Free [Warrior] appears"
+			"Free [Scout] appears",
+			"Free [Archer] appears",
+			"Discover [Archery]"
 		]
 	},
 	//temp
