@@ -273,14 +273,14 @@
   },
 	{
 		"name": "Tycer",
-		"leaderName": "Saint",
+		"leaderName": "Core Epsilon",
 	  	"style": "Tycer",
 		"outerColor": [1, 1, 1],
 		"innerColor": [242, 232, 211],
 
 		"startBias": ["Mountain"],
 	  
-		"uniqueName": "Scourge of God",
+		"uniqueName": "A new Birth",
 		"uniques": ["[+1 Production] from every [Pasture]", "Cities are razed [2] times as fast", "Starts with [Animal Husbandry]", "\"Borrows\" city names from other civilizations in the game"],
 		"cities": ["no_name",
 			  ]
