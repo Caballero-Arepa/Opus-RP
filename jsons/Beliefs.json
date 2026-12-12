@@ -222,7 +222,10 @@
     {
         "name": "Choral Music",
         "type": "Follower",
-        "uniques": ["[+2 Culture] from every [Temple] <in cities with at least [5] [Followers of this Religion]>"]
+        "uniques": [
+          "[+2 Culture] from every [Temple] <in cities with at least [4] [Followers of this Religion]>",
+          "[+2 Culture] from every [Monastery] <in cities with at least [8] [Followers of this Religion]>",
+        ]
     },
     {
         "name": "Divine inspiration",
@@ -232,7 +235,7 @@
     {
         "name": "Feed the World",
         "type": "Follower",
-        "uniques": ["[+1 Food] from every [Shrine]", "[+1 Food] from every [Temple]"]
+        "uniques": ["[+1 Food] from every [Shrine]", "[+1 Food] from every [Temple]", "[+1 Food] from every [Monastery]"]
     },
     {
         "name": "Guruship",
@@ -242,7 +245,7 @@
     {
         "name": "Holy Arms",
         "type": "Follower",
-        "uniques": ["[1] Unit Supply per [3] population [in this city]"]
+        "uniques": ["[1] Unit Supply per [3] population [in cities following this religion]"]
     },
     {
         "name": "Holy Warriors",
@@ -255,9 +258,9 @@
         "uniques": ["[+3 Faith] from every [Amphitheater] <in cities with at least [3] [Followers of this Religion]>"]
     },
     {
-        "name": "Monasteries",
+        "name": "Cultural Reinstitution",
         "type": "Follower",
-        "uniques": ["May buy [Monastery] buildings for [100] [Faith] [in cities following this religion]"]
+        "uniques": ["May buy [Culture] buildings with [Faith] [in cities following this religion]"]
     },
     {
         "name": "Mosques",
