@@ -83,6 +83,8 @@
 		"requiredTech": "Pottery",
 		"uniques": ["Only available <when religion is enabled>","Provides [2] [CityImportanceFactor]"]
 	},*/
+
+	
 	{
 		"name": "University",
 		"maintenance": 2,
@@ -95,6 +97,18 @@
 			"[+2 Science] from [Geothermal Plains] tiles [in this city]",
 		],
 		"requiredTech": "Education"
+	},
+	{
+		"name": "Monastery",
+		"maintenance": 2,
+		"hurryCostModifier": 10,
+		"percentStatBonus": {"faith": 25},
+		"faith": 2,
+		"uniques": [
+			"Only available <after adopting [Organized Religion]>",
+			"Only available <when religion is enabled>",
+			"Destroyed when the city is captured"
+		]
 	},
 	//Eggy
 	{
