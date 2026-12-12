@@ -65,7 +65,6 @@
                 "uniques": [
                     "[+15]% growth [in all cities]",
                     "Provides a [Aqueduct] in your first [4] cities for free",
-                    "Get the leader title of [Lord [leaderName]]"
                 ]
             }
         ]
@@ -136,7 +135,6 @@
                 "name": "Liberty Complete",
                 "uniques": [
                     "Free Great Person",
-                    "Get the leader title of [Consul [leaderName]]"
                 ]
             }
         ]
@@ -243,20 +241,29 @@
                 "name": "Organized Religion",
                 "uniques": [
                     "[+1 Faith] from every [Shrine]",
-                    "[+1 Faith] from every [Temple]"
+                    "[+1 Faith] from every [Temple]",
+                    "Comment [Unlocks the Monastery building once you research Education.]",
+                    "Comment [Note: The building's stats are changed compared to base game.]"
                 ],
                 "row": 1,
                 "column": 2
             },
             {
                 "name": "Mandate Of Heaven",
-                "uniques": ["[50]% of excess happiness converted to [Culture]"],
+                "uniques": [
+                    "[100]% of excess happiness converted to [Culture]",
+                    "[50]% of excess happiness converted to [Faith]",
+                ],
                 "row": 1,
                 "column": 5
             },
             {
                 "name": "Theocracy",
-                "uniques": ["[+10]% [Gold] from every [Temple]"],
+                "uniques": [
+                    "[+10]% [Gold] from every [Temple]",
+                    "[+10]% [Gold] from every [Monastery]",
+                    "Gain a free [Pantheon] belief",
+                ],
                 "requires": ["Organized Religion"],
                 "row": 2,
                 "column": 1
@@ -264,7 +271,7 @@
             {
                 "name": "Reformation",
                 "uniques": [
-                    "[+33]% [Culture] [in all cities with a world wonder]",
+                    "Gain a free [Enhancer] belief",
                     "Empire enters golden age"
                 ],
                 "requires": ["Organized Religion"],
@@ -273,7 +280,10 @@
             },
             {
                 "name": "Free Religion",
-                "uniques": ["[-10]% Culture cost of adopting new Policies"],
+                "uniques": [
+                    "[+20]% [Culture] [in all cities with a world wonder]",
+                    "[-10]% Culture cost of adopting new Policies"
+                ],
                 "requires": ["Mandate Of Heaven", "Reformation"],
                 "row": 3,
                 "column": 4
@@ -283,7 +293,6 @@
                 "uniques": [
                     "[Faith] cost of purchasing items in cities [-20]%",
                     "[+3 Gold, +3 Culture] from every [Holy site]",
-                    "Get the leader title of [[leaderName] the Pious]"
                 ]
             }
         ]
@@ -361,7 +370,6 @@
                     "Influence of all other civilizations with all city-states degrades [25]% faster",
                     "City-State territory always counts as friendly territory",
                     "Gain an extra spy",
-                    "Get the leader title of [[leaderName] the Enlightened]"
                 ]
             }
         ]
@@ -432,7 +440,6 @@
                     "[+1 Gold] from every [Trading post]",
                     "[+100]% Gold from Great Merchant trade missions",
                     "May buy [Great Merchant] units for [1000] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([500]) <starting from the [Industrial era]>",
-                    "Get the leader title of [Doge [leaderName]]"
                 ]
             }
         ]
@@ -500,7 +507,6 @@
                 "uniques": [
                     "[2] Free Technologies",
                     "May buy [Great Scientist] units for [1000] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([500]) <starting from the [Industrial era]>",
-                    "Get the leader title of [[leaderName] the Wise]"
                 ]
             }
         ]
@@ -563,7 +569,6 @@
                     "[+100]% Yield from every [Great Improvement]",
                     "[+50]% Golden Age length",
                     "May buy [Great Artist] units for [1000] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([500]) <starting from the [Industrial era]>",
-                    "Get the leader title of [President [leaderName]]"
                 ]
             }
         ]
@@ -633,7 +638,6 @@
                 "uniques": [
                     "[+25]% Strength <when attacking> <for [Military] units> <for [50] turns>",
                     "May buy [Great General] units for [1000] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([500]) <starting from the [Industrial era]>",
-                    "Get the leader title of [[leaderName] the Terrible]"
                 ]
             }
         ]
@@ -704,7 +708,6 @@
                 "uniques": [
                     "[+2 Food, +2 Production, +2 Science, +2 Gold, +2 Culture] [in all cities]",
                     "May buy [Great Engineer] units for [1000] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([500]) <starting from the [Industrial era]>",
-                    "Get the leader title of [Chairman [leaderName]]"
                 ]
             }
         ]
