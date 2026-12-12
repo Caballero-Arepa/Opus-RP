@@ -144,28 +144,52 @@
 		"Catalina Mendoza", "Álvaro Bazán", "Valeria Salazar", "Diego Almagro", "Jimena Díaz"]
   },
   {
-		"name": "David",
-		"leaderName": "Pavithra Vistarak",
-	  	"style": "Dathayans",
-		"outerColor": [252, 155, 1],
-		"innerColor": [255, 255, 237],
+	"name": "David",
+	"leaderName": "Pavithra Vistarak",
+	"adjective": ["Ayutthayan"],
+	"style": "Dathayans",
+	"outerColor": [252, 155, 1],
+	"innerColor": [255, 255, 237],
 
-        "defeated": "That's not okayish.",
-     	"introduction": "Hello, I'm okayish.",
-	    "neutralHello": "Hello, I'm okayish.",
-	    "hateHello": "That's not okayish.",
-	    "tradeRequest": "Hello, I'm okayish.",
-	  
-		"startBias": ["Avoid [Tundra]"],
-		"uniqueName": "A shrine a day keeps the sinners away",
-		"uniqueText": "Land units may move immediately once bought. Receive free Shrine in capital at the beginning of the game and then in each of your cities after researching Philosophy. Receive a free Temple after researching Education",
-		"uniques": [
-			"[Land] units gain the [Crusader] promotion","Gain a free [Shrine] [in capital]","Gain a free [Shrine] [in all cities] <after discovering [Philosophy]>","Gain a free [Temple] [in all cities] <after discovering [Education]>",
-			"[+1] Movement <for [Settler] units> <when number of [turns] is less than [32]> <hidden from users>",
-		],
+	"preferredVictoryType": "Cultural",
+	"favoredReligion": "Sikhism",
 
-		"cities": ["Nikolina", "Pistis", "Paragogi", "Trofi", "Epistemi"
-			  ]
+	"startIntroPart1": "May the blessings of the Spirit be upon you, oh great Pavithra, the consolidator of the mighty and ancient Ayutthayan tribes! Blessed be the holy lands of Ayutthaya, where wheat grows and milk flows. Although many enemies will declare war against you, Ayutthaya will endure the test of time; how could such a great nation be gone forever?",
+	"introduction": "I am Pavithra Vistarak of Ayutthaya, the land where wheat grows and milk flows. From a small settlement I raised a fortress, turning mud into marble, and I'll make sure it lasts.",
+	"neutralHello": "Feel at home here, but don't feel like you're at yours.",
+	"hateHello": "We are listening; be quick and go on about your day.",
+	"tradeRequest": "We seek knowledge, artistry, and craftsmanship. What do you have to offer?",
+	"declaringFriendship": "For fear of screaming for help, great people die, and so do their nations.",
+
+	"declaringWar": "A single roach can ruin a granary; it is necessary to stomp them all.",
+	"attacked": "After all, the savages have decided they are the ones who want to civilize me.",
+	"defeated": "There is no better purpose in life than to die trying to achieve the impossible.",
+	"afterPeace": "We knew it was madness to keep throwing yourselves against our swords.",
+	"denounced": "Your arkinian words are a curse upon this world!",
+	"neutralDenouncing": "Our lands are abundant, yet do not stretch your hands to grab it all, lest they get chopped off.",
+	"hateDenouncing": "Quit your arkinian ways, or you'll eat ground worms like them!",
+
+	"neutralRejectingDemand": "A good Prabhu Trata needs to think of her Bhumiyuktah; that's a no for me.",
+	"hateRejectingDemand": "This deal is arkinian, and arkinians don't belong in our lands!",
+
+	"startBias": ["Avoid [Tundra]"],
+	"uniqueName": "A shrine a day keeps the sinners away",
+	"uniqueText": "+1 faith [Faith] in capital, +1 faith [Faith] in all cities after discovering Philosophy, +2 faith [Faith] in all cities after discovering Education",
+	"uniques": [
+		"[Land] units gain the [Crusader] promotion",
+		"Gain a free [Shrine] [in capital]",
+		"Gain a free [Shrine] [in all cities] <after discovering [Philosophy]>",
+		"Gain a free [Temple] [in all cities] <after discovering [Education]>"
+	],
+
+	"cities": [
+		"Nikolina Nagara"
+	],
+
+	"civilopediaText": [
+		{ "text": "Little Sanskrit-speaking kittens that only want to gorge themselves to death now have the massive task of spreading their religion, their borders, and their culture, in that order, and more often than not through peace." },
+		{ "text": "Commanded by the Spirit of Ayutthaya, the kittens must build shrines and temples in every single corner of the world, and try to achieve the first world religion, even if they upset their neighbours.", "header": "Spirit's mandate." }
+	]
   },
   {
 		"name": "Puppyface",
