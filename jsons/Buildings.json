@@ -108,7 +108,8 @@
 			"Only available <after adopting [Organized Religion]>",
 			"Only available <when religion is enabled>",
 			"Destroyed when the city is captured"
-		]
+		],
+		"requiredTech": "Education"
 	},
 	//Eggy
 	{
