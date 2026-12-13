@@ -6,10 +6,11 @@
 		"gold": 1,
 		"RGB": [0, 171, 169],
 		"uniques": [
-					"Coastal Water",
-					"Fresh water", "Fresh Water Source",
-					"Considered [Food] when determining start locations",
-					"Considered [Desirable] when determining start locations"],
+			"Coastal Water",
+			"Becomes [Fresh Lakes] when adjacent to [Terrain]",
+			//"Fresh water",
+			"Considered [Food] when determining start locations",
+			"Considered [Desirable] when determining start locations"],
         "civilopediaText": [
             {"text": "Lakes provide fresh water to adjacent tiles, allowing farming where it would otherwise not be possible (similar to Rivers and Oases)."},
             {"text": "Rivers", "link":"Terrain/River"},
@@ -20,13 +21,10 @@
         ]
 	},
 	{
-		"name": "TestLakes",
-		"type": "Water",
-		"food": 10,
-		"RGB": [100, 56, 220],
-		"uniques": [
-					"Coastal Water","Fresh Water Source",
-					],
+		"name": "Fresh Lakes",
+		"type": "TerrainFeature",
+		"occursOn": ["Lakes"],
+		"uniques": ["Fresh water"]
 	},
 	{
 		"name": "Shallow Waters",
