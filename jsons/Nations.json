@@ -306,7 +306,9 @@
 		"startBias": ["Mountain"],
 	  
 		"uniqueName": "A new Birth",
-		"uniques": ["[+1 Production] from every [Pasture]", "Cities are razed [2] times as fast", "Starts with [Animal Husbandry]", "\"Borrows\" city names from other civilizations in the game"],
+		"uniques": ["[+1 Production] from every [Pasture]", "Cities are razed [2] times as fast", "Starts with [Animal Husbandry]", "\"Borrows\" city names from other civilizations in the game",
+		"[+1 Gold] from every [Fish]", "[+1 Science] from every [Crab]", "[+1 Science] from every [Coral]",
+		"Gain control over [Fish] tiles in a [3]-tile radius <in [Capital] cities>","Gain control over [Coral] tiles in a [3]-tile radius <in [Capital] cities>"],
 		"cities": ["no_name",
 			  ]
   },
