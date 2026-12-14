@@ -40,7 +40,8 @@
 	    "denounced": "The lion does not concern himself with the opinions of sheep."
 	  
 		"uniqueName": "The Three Lots",
-		"uniques": ["[+2 Culture] [in all cities] <before discovering [Steam Power]>"],
+		"uniques": ["[+2 Culture] [in all cities] <before discovering [Steam Power]>",
+		             "Starts with [Sailing]"],
 		"cities": ["no_name",]
   },
   {
