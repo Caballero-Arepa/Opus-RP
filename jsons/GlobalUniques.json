@@ -27,6 +27,8 @@
 
         //City uniques
         //Town uniques
+        //Meta
+        "[This Unit] takes [10] damage <in tiles adjacent to [{Friendly} {Ravignir} {City center}] tiles>","[This Unit] takes [5] damage <in tiles adjacent to [{Enemy} {Ravignir} {City center}] tiles>",
     ],
     "civilopediaText": [
         {"text": "Global uniques are ruleset-wide modifiers that apply to all civilizations."}
