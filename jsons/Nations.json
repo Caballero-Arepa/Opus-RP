@@ -249,7 +249,9 @@
 		"innerColor": [13, 181, 178],
 
 		"uniqueName": "Worship of the Old Gods",
-		"uniques": ["[+1 Faith] [in all cities] <before the [Medieval era]>"],
+		"uniques": ["[+1 Faith] [in all cities] <before the [Medieval era]>",
+		"Triggers a [Vainamoinen's winter] event <after turn number [33]> <once>",
+		],
 
 		"cities": ["Helsinki","Espoo","Tampere","Vantaa","Turku","Oulu","Lahti","Kuopio","Jyvaeskylae","Pori","Lappeenranta","Vaasa","Kotka","Joensuu","Haemeenlinna","Porvoo","Mikkeli","Hyvinge","Jaevenpaeae","Nurmijaervi","Rauma","Mellunkylae","Lohja","Vuosaari","Kokkola",
 			  ]
