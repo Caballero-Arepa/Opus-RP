@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Vainamoinen's winter",
+    "text": "Vainamoinen is back in the drivers seat.",
+    "choices": [
+      "text": "The worst of the winter seems now behind us.",
+      "uniques": ["[5]% Food is carried over after population increases [in all cities]", "Gain [60] [Culture]"],
+    ]
+  }
+]
