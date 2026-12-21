@@ -2,6 +2,7 @@
 	//Uniques
 	{
 		"name": "Dromon",
+		"unitType": "Ranged Water",
 		"uniqueTo": "Gandalf",
 	},
 	{
