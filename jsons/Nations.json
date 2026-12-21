@@ -182,7 +182,7 @@
 		"Gain a free [Shrine] [in capital]",
 		"Gain a free [Shrine] [in all cities] <after discovering [Philosophy]>",
 		"Gain a free [Temple] [in all cities] <after discovering [Education]>",
-		"[+2 Faith] from every [Monument]",
+		"[+2 Faith] from every [Monument] <hidden from users>",
 	],
 
 	"cities": [
@@ -238,8 +238,9 @@
 		"startBias": ["Mountain"],
 		"uniqueName": "Mining Riches",
 		"uniques": ["[+2 Gold, +2 Production] from every [Quarry]", "[+2 Production] from every [Silver]",
-			   "[+1 Gold] from every [Mine] <during a Golden Age>",
-		       "[+1 Culture] from every [Monument]",
+			"[+1 Gold] from every [Mine] <during a Golden Age>",
+		    "[+1 Culture] from every [Monument] <hidden from users>",
+			"Llama Farm Civ <hidden from users>"
 		],
 
 		"cities": ["Yurigrad", "Krasnov", "Zoryagrad", "Varkesh", "Dravinsk", "Orlovsk", "Belovar", "Karsograd", "Novy Krest", "Morvinsk", "Drazhny", "Veligrad", "Severosk", "Radekov", "Chernovik", "Ostrovar", "Zhelezgrad", "Mirsk", "Tarnov", "Volnigrad",
@@ -253,8 +254,9 @@
 		"innerColor": [13, 181, 178],
 
 		"uniqueName": "Worship of the Old Gods",
-		"uniques": ["[+1 Faith] [in all cities] <before the [Medieval era]>",
-		"Triggers a [Vainamoinen's winter] event <after turn number [33]> <once>",
+		"uniques": [
+			"[+1 Faith] [in all cities] <before the [Medieval era]>",
+			"Triggers a [Vainamoinen's winter] event <upon turn start> <after turn number [33]> <once>",
 		],
 
 		"cities": ["Helsinki","Espoo","Tampere","Vantaa","Turku","Oulu","Lahti","Kuopio","Jyvaeskylae","Pori","Lappeenranta","Vaasa","Kotka","Joensuu","Haemeenlinna","Porvoo","Mikkeli","Hyvinge","Jaevenpaeae","Nurmijaervi","Rauma","Mellunkylae","Lohja","Vuosaari","Kokkola",
@@ -297,7 +299,9 @@
 		"uniqueName": "The Mandate of Dhärs",
 		"uniques": ["Units ignore terrain costs when moving into any tile with Hills",
 			"[-50]% maintenance on road & railroads",
-			"No Maintenance costs for improvements in [Hill] tiles"],
+			"No Maintenance costs for improvements in [Hill] tiles",
+			"Llama Farm Civ <hidden from users>"
+		],
 
 		"cities": ["no_name",
 			  ]
@@ -313,8 +317,10 @@
 	  
 		"uniqueName": "A new Birth",
 		"uniques": ["[+1 Production] from every [Pasture]", "Cities are razed [2] times as fast", "Starts with [Animal Husbandry]", "\"Borrows\" city names from other civilizations in the game",
-		"[+1 Gold] from every [Fish]", "[+1 Science] from every [Crab]", "[+1 Science] from every [Coral]",
-		"Triggers a [Tycer boost I] event <upon turn start> <once>"],
+			"[+1 Gold] from every [Fish] <hidden from users>",
+			"[+1 Science] from every [Crab] <hidden from users>",
+			"[+1 Science] from every [Coral] <hidden from users>",
+			"Triggers a [Tycer boost I] event <upon turn start> <once>"],
 		"cities": ["no_name",
 			  ]
   },
