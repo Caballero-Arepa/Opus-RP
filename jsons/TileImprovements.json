@@ -3,14 +3,48 @@
 	{
 		"name": "Yam Farm",
 		"uniqueTo": "Belias",
+		"terrainsCanBeBuiltOn": ["Jungle"],
+		"food": 1,
+		"turnsToBuild": 7,
+		"techRequired": "Agriculture",
+		"uniques": [
+			"[+1 Food] <after discovering [Civil Service]>",
+			"[+1 Food] <after discovering [Fertilizer]>",
+			"Does not need removal of [Jungle]"
+		]
 	},
 	{
 		"name": "Vigilance Post",
 		"uniqueTo": "Doubloon",
+		"techRequired": "Construction",
+		"replaces": "Fort",
+		"gold": 2,
+		"production": 1,
+		"terrainsCanBeBuiltOn": ["Plains","Grassland","Tundra","Mesa Desert","Highlands","Mangrove Forest","Hill","Forest","Jungle"],
+		"turnsToBuild": 9,
+		"uniques": [
+			"Gives a defensive bonus of [25]%", 
+			"Adjacent enemy units ending their turn take [10] damage",
+			"Cannot be built on [Oasis] tiles",
+			"Provides [1] [Fortifications Upkeep] <for [non-[Ravignir]] Civilizations>",
+			"Provides [1] [Fortifications Upkeep] <for [Ravignir] Civilizations> <in tiles without [Hill]>",
+			"Gain control over [Unowned] tiles in a [1]-tile radius",
+			"Only available <within [5] tiles of a [{your} {City center}]> <hidden from users>",
+			"Comment [Only available within 5 tiles of your cities]",
+			"Land Control",
+			"TIER II Fort",
+			"TIER I Fort",
+		],
 	},
 	{
 		"name": "Polder",
 		"uniqueTo": "Darko",
+		"food": 3,
+		"terrainsCanBeBuiltOn": ["Marsh", "Flood plains"],
+		"turnsToBuild": 7,
+		"uniques": ["[+1 Production, +2 Gold] <after discovering [Economics]>", "Pillaging this improvement yields approximately [+18 Gold]"],
+		"techRequired": "Guilds",
+		"shortcutKey": "F"
 	},
 	//Change
   {
