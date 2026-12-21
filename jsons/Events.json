@@ -10,7 +10,7 @@
         ]
   },
   {
-    "name: "Darko boost I",
+    "name": "Darko boost I",
     "choices": [{"text": "Discover Sailing",
       "uniques": ["Discover [Sailing]"]
     }]
