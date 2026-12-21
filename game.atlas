@@ -4,1100 +4,1178 @@ size: 2048, 2048
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-NationIcons/Darko
-  rotate: false
-  xy: 4, 4
-  size: 1254, 1254
-  orig: 1254, 1254
-  offset: 0, 0
-  index: -1
-
-game2.png
-size: 2048, 2048
-format: RGBA8888
-filter: MipMapLinearLinear, MipMapLinearLinear
-repeat: none
 BuildingIcons/Banana Barn
   rotate: false
-  xy: 1036, 1452
+  xy: 1786, 1726
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Banana Exchange
   rotate: false
-  xy: 1508, 1924
+  xy: 1016, 672
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Banana Research Facility
   rotate: false
-  xy: 891, 892
+  xy: 683, 439
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Bloontonium Reactor
   rotate: false
-  xy: 1036, 1128
+  xy: 1894, 1618
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Final Factory
   rotate: false
-  xy: 1036, 1128
+  xy: 1894, 1618
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Capsule
   rotate: false
-  xy: 1007, 804
+  xy: 484, 93
   size: 80, 80
   orig: 80, 80
   offset: 0, 0
   index: -1
 BuildingIcons/EGG TV Headquarters
   rotate: false
-  xy: 1616, 1816
+  xy: 1232, 659
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/EGG TV Studio
   rotate: false
-  xy: 1616, 1816
+  xy: 1232, 659
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Giant Eggman Statue
   rotate: false
-  xy: 683, 576
+  xy: 692, 115
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Grand Palace
+  rotate: false
+  xy: 800, 331
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Grand Palace
+  rotate: false
+  xy: 800, 331
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Jungle Drums
   rotate: false
-  xy: 1352, 1608
+  xy: 1007, 456
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+BuildingIcons/Lake City
+  rotate: false
+  xy: 1266, 1522
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
 BuildingIcons/Launch Base
   rotate: false
-  xy: 1568, 1708
+  xy: 1489, 1208
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Monkey Academy
   rotate: false
-  xy: 1784, 1708
+  xy: 1474, 1100
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Monkey Bank
   rotate: false
-  xy: 999, 892
+  xy: 1482, 992
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Monkey Intelligence Bureau
   rotate: false
-  xy: 757, 468
+  xy: 1695, 1402
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Monkey Statue
   rotate: false
-  xy: 1215, 804
+  xy: 1705, 1294
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Reactive Factory
   rotate: false
-  xy: 865, 460
+  xy: 1547, 452
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Sparkworks
   rotate: false
-  xy: 428, 293
+  xy: 1590, 754
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Temple of the Monkey God
   rotate: false
-  xy: 1892, 1600
+  xy: 908, 236
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+BuildingIcons/Water City
+  rotate: false
+  xy: 575, 547
+  size: 225, 225
+  orig: 225, 225
+  offset: 0, 0
+  index: -1
 ImprovementIcons/Banana Farm
   rotate: false
-  xy: 4, 78
+  xy: 1266, 983
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Banana Plantation
   rotate: false
-  xy: 433, 509
+  xy: 112, 25
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Castle
   rotate: false
-  xy: 683, 684
+  xy: 1374, 876
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Fort
   rotate: false
-  xy: 683, 684
+  xy: 1374, 876
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Fortress
   rotate: false
-  xy: 683, 684
+  xy: 1374, 876
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Wooden Fort
   rotate: false
-  xy: 683, 684
+  xy: 1374, 876
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Encampment
   rotate: false
-  xy: 1036, 1768
+  xy: 4, 133
   size: 256, 256
   orig: 256, 256
   offset: 0, 0
   index: -1
 ImprovementIcons/Hillfort
   rotate: false
-  xy: 649, 360
+  xy: 800, 223
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Motte and Bailey
   rotate: false
-  xy: 649, 360
+  xy: 800, 223
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Ringworks
   rotate: false
-  xy: 649, 360
+  xy: 800, 223
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Stone Keep
   rotate: false
-  xy: 649, 360
+  xy: 800, 223
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Lake Boat
   rotate: false
-  xy: 1460, 1708
+  xy: 1115, 456
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Land Occupation
   rotate: false
-  xy: 4, 1000
-  size: 1024, 1024
-  orig: 1024, 1024
+  xy: 1223, 443
+  size: 100, 100
+  orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Land Takeover
   rotate: false
-  xy: 4, 1000
-  size: 1024, 1024
-  orig: 1024, 1024
+  xy: 1223, 443
+  size: 100, 100
+  orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Water Control
   rotate: false
-  xy: 4, 1000
-  size: 1024, 1024
-  orig: 1024, 1024
+  xy: 1223, 443
+  size: 100, 100
+  orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Pineapple Stand
   rotate: false
-  xy: 791, 676
+  xy: 1439, 443
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Potassium Pit
   rotate: false
-  xy: 899, 784
+  xy: 1482, 668
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Ring of Fire
   rotate: false
-  xy: 1007, 696
+  xy: 376, 73
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Settlements
+  rotate: false
+  xy: 1906, 970
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Yam Farm
+  rotate: false
+  xy: 1655, 344
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 LeaderIcons/Cranky Kong
   rotate: false
-  xy: 4, 394
+  xy: 1266, 1299
   size: 215, 215
   orig: 215, 215
   offset: 0, 0
   index: -1
 LeaderIcons/Davak
   rotate: false
-  xy: 4, 617
+  xy: 4, 397
   size: 563, 375
   orig: 563, 375
   offset: 0, 0
   index: -1
 NationIcons/Belias
   rotate: false
-  xy: 1036, 1344
+  xy: 1786, 1618
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Clementine
   rotate: false
-  xy: 1144, 1452
+  xy: 476, 289
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+NationIcons/Darko
+  rotate: false
+  xy: 4, 780
+  size: 1254, 1254
+  orig: 1254, 1254
+  offset: 0, 0
+  index: -1
 NationIcons/David
   rotate: false
-  xy: 1036, 1560
+  xy: 268, 189
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Doubloon
   rotate: false
-  xy: 1144, 1020
+  xy: 1266, 767
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Doubloon old
   rotate: false
-  xy: 1508, 1816
+  xy: 1374, 768
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Eggy
   rotate: false
-  xy: 1300, 1824
+  xy: 808, 572
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Fanat
   rotate: false
-  xy: 1940, 1817
+  xy: 584, 223
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Fanat old
   rotate: false
-  xy: 112, 78
+  xy: 692, 331
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Firelord
   rotate: false
-  xy: 433, 401
+  xy: 692, 223
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Gandalf
   rotate: false
-  xy: 575, 576
+  xy: 584, 115
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/HyperRed
   rotate: false
-  xy: 1352, 1716
+  xy: 899, 464
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Luis
   rotate: false
-  xy: 1676, 1708
+  xy: 1597, 1208
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/OSpin
   rotate: false
-  xy: 320, 195
+  xy: 1813, 1186
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Phantom
   rotate: false
-  xy: 328, 87
+  xy: 1906, 1078
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Puppyface
   rotate: false
-  xy: 899, 676
+  xy: 1448, 560
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Ravignir
   rotate: false
-  xy: 865, 568
+  xy: 1556, 560
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Really
   rotate: false
-  xy: 865, 352
+  xy: 1547, 344
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Tycer
+  rotate: false
+  xy: 908, 128
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ReligionIcons/Order of the Sun God
   rotate: false
-  xy: 227, 411
+  xy: 1489, 1316
   size: 198, 198
   orig: 198, 198
   offset: 0, 0
   index: -1
 ResourceIcons/Bison
   rotate: false
-  xy: 1036, 1236
+  xy: 1266, 875
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Coral
   rotate: false
-  xy: 1144, 1344
+  xy: 476, 181
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Fortification Upkeep
+  rotate: false
+  xy: 268, 81
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Fortification Upkeep
+  rotate: false
+  xy: 268, 81
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Sunken Treasures
   rotate: false
-  xy: 860, 244
+  xy: 1806, 754
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Dark Land
   rotate: false
-  xy: 1300, 1788
+  xy: 1994, 2006
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Dark Land+Farm
   rotate: false
-  xy: 335, 311
+  xy: 908, 360
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Dragon Peak
   rotate: false
-  xy: 375, 303
+  xy: 1484, 399
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Geothermal Plains
   rotate: false
-  xy: 1252, 1155
+  xy: 860, 79
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Grand Mesa
   rotate: false
-  xy: 1252, 1119
+  xy: 220, 97
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Grand MesaM
   rotate: false
-  xy: 1252, 1119
+  xy: 220, 97
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Highlands
   rotate: false
-  xy: 1252, 1073
+  xy: 436, 27
   size: 32, 38
   orig: 32, 38
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/IMT 1
   rotate: false
-  xy: 1252, 1037
+  xy: 1196, 343
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/IMT 2
   rotate: false
-  xy: 1292, 1155
+  xy: 1994, 1970
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/UMT 2
   rotate: false
-  xy: 1292, 1155
+  xy: 1994, 1970
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/IMT 3
   rotate: false
-  xy: 1292, 1119
+  xy: 1236, 343
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/UMT 3
   rotate: false
-  xy: 1292, 1119
+  xy: 1236, 343
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/IMT 4
   rotate: false
-  xy: 1292, 1083
+  xy: 1994, 1934
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/UMT 4
   rotate: false
-  xy: 1292, 1083
+  xy: 1994, 1934
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/IMT 5
   rotate: false
-  xy: 1292, 1047
+  xy: 1276, 343
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/UMT 5
   rotate: false
-  xy: 1292, 1047
+  xy: 1276, 343
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Magma Ravine
   rotate: false
-  xy: 436, 193
+  xy: 1994, 1898
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mangrove Forest
   rotate: false
-  xy: 436, 156
+  xy: 1994, 1861
   size: 32, 29
   orig: 32, 29
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/UMF 6
   rotate: false
-  xy: 436, 156
+  xy: 1994, 1861
   size: 32, 29
   orig: 32, 29
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mesa Desert
   rotate: false
-  xy: 436, 120
+  xy: 1316, 343
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mesa DesertHill
   rotate: false
-  xy: 436, 84
+  xy: 1356, 343
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mount Dragonjaw
   rotate: false
-  xy: 436, 40
+  xy: 948, 344
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Ocean+Rocky Waters
   rotate: false
-  xy: 436, 4
+  xy: 1396, 343
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Quicksand
   rotate: false
-  xy: 476, 193
+  xy: 988, 352
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/UMF 5
   rotate: false
-  xy: 476, 193
+  xy: 988, 352
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Quicksand2
   rotate: false
-  xy: 476, 157
+  xy: 1436, 343
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/UMF 1
   rotate: false
-  xy: 476, 157
+  xy: 1436, 343
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/UMF 4
   rotate: false
-  xy: 476, 157
+  xy: 1436, 343
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Quicksand3
   rotate: false
-  xy: 476, 121
+  xy: 860, 43
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/UMF 2
   rotate: false
-  xy: 476, 121
+  xy: 860, 43
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/UMF 3
   rotate: false
-  xy: 476, 121
+  xy: 860, 43
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Rocky Waters
   rotate: false
-  xy: 476, 85
+  xy: 1484, 363
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/UMT 1
   rotate: false
-  xy: 476, 49
+  xy: 1196, 307
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Volcano
   rotate: false
-  xy: 476, 11
+  xy: 1236, 305
   size: 32, 30
   orig: 32, 30
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Cliff-Mesa Desert-Desert-Bottom
   rotate: false
-  xy: 4, 10
+  xy: 1590, 686
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Cliff-Mesa Desert-Grassland-Bottom
   rotate: false
-  xy: 4, 10
+  xy: 1590, 686
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Cliff-Mesa Desert-Plains-Bottom
   rotate: false
-  xy: 4, 10
+  xy: 1590, 686
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Cliff-Mesa Desert-Desert-BottomLeft
   rotate: false
-  xy: 1244, 1592
+  xy: 908, 396
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Cliff-Mesa Desert-Grassland-BottomLeft
   rotate: false
-  xy: 1244, 1592
+  xy: 908, 396
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Cliff-Mesa Desert-Plains-BottomLeft
   rotate: false
-  xy: 1244, 1592
+  xy: 908, 396
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Cliff-Mesa Desert-Desert-BottomRight
   rotate: false
-  xy: 791, 608
+  xy: 980, 388
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Cliff-Mesa Desert-Grassland-BottomRight
   rotate: false
-  xy: 791, 608
+  xy: 980, 388
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Cliff-Mesa Desert-Plains-BottomRight
   rotate: false
-  xy: 791, 608
+  xy: 980, 388
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Dragon Peak
   rotate: false
-  xy: 335, 347
+  xy: 1052, 392
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Encampment
   rotate: false
-  xy: 428, 229
+  xy: 1124, 392
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Fort
   rotate: false
-  xy: 1223, 632
+  xy: 1196, 379
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Highlands
   rotate: false
-  xy: 76, 14
+  xy: 1268, 379
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Highlands2
   rotate: false
-  xy: 148, 14
+  xy: 1340, 379
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/HillM
   rotate: false
-  xy: 220, 23
+  xy: 1412, 379
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/HillM2
   rotate: false
-  xy: 292, 23
+  xy: 484, 29
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Howling Winds
   rotate: false
-  xy: 364, 19
+  xy: 572, 47
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Lake-Belias
   rotate: false
-  xy: 1223, 564
+  xy: 644, 47
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Mangrove Forest
   rotate: false
-  xy: 1295, 628
+  xy: 716, 47
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Mesa Desert
   rotate: false
-  xy: 1252, 1528
+  xy: 788, 51
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Mesa Desert-old
   rotate: false
-  xy: 1252, 1451
+  xy: 220, 4
   size: 64, 69
   orig: 64, 69
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Mount Dragonjaw
   rotate: false
-  xy: 1252, 1387
+  xy: 292, 17
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Rocky Waters
   rotate: false
-  xy: 1252, 1319
+  xy: 364, 5
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Volcano
   rotate: false
-  xy: 1252, 1255
+  xy: 1052, 328
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Wooden Fort
   rotate: false
-  xy: 1252, 1191
+  xy: 1124, 328
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 UnitIcons/Apache Dartship
   rotate: false
-  xy: 575, 684
+  xy: 4, 25
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Atomic Destroyer
   rotate: false
-  xy: 783, 892
+  xy: 575, 439
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Bloontonium Bomb
   rotate: false
-  xy: 783, 892
+  xy: 575, 439
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Bionic Boomerang Thrower
   rotate: false
-  xy: 1616, 1924
+  xy: 1124, 672
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Bloontonium Missile
   rotate: false
-  xy: 1724, 1924
+  xy: 1894, 1726
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Bloontonium Sub
   rotate: false
-  xy: 1832, 1924
+  xy: 1016, 564
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Bomb Shooter
   rotate: false
-  xy: 1036, 1020
+  xy: 1124, 564
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Boomerang Thrower
   rotate: false
-  xy: 1940, 1925
+  xy: 1374, 984
   size: 100, 99
   orig: 100, 99
   offset: 0, 0
   index: -1
 UnitIcons/Dart Monkey
   rotate: false
-  xy: 1144, 1236
+  xy: 1786, 1510
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Dartling Gun
   rotate: false
-  xy: 1144, 1128
+  xy: 1894, 1510
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Eggrobo
   rotate: false
-  xy: 1724, 1816
+  xy: 1232, 551
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Elite Sniper Monkey
   rotate: false
-  xy: 1832, 1816
+  xy: 584, 331
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Glaive Lord
   rotate: false
-  xy: 541, 468
+  xy: 1340, 659
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Glaive Monkey
   rotate: false
-  xy: 649, 468
+  xy: 1340, 551
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Glue Monkey
   rotate: false
-  xy: 541, 360
+  xy: 791, 439
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Hydra Rocket Pods
   rotate: false
-  xy: 1244, 1660
+  xy: 800, 115
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Landlord
+  rotate: false
+  xy: 1331, 443
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Monkey Ace
   rotate: false
-  xy: 1892, 1708
+  xy: 1582, 1100
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Monkey Buccaneer
   rotate: false
-  xy: 1107, 912
+  xy: 1482, 884
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Monkey Engineer
   rotate: false
-  xy: 1215, 912
+  xy: 1482, 776
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Monkey Pirates
   rotate: false
-  xy: 757, 360
+  xy: 1803, 1402
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Monkey Rider
   rotate: false
-  xy: 1107, 804
+  xy: 1911, 1402
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Monkey Sub
   rotate: false
-  xy: 227, 303
+  xy: 1705, 1186
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Mortar Monkey
   rotate: false
-  xy: 212, 195
+  xy: 1690, 1078
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Ninja Monkey
   rotate: false
-  xy: 220, 87
+  xy: 1798, 1078
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Pineapple Plane
   rotate: false
-  xy: 791, 784
+  xy: 1921, 1186
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Robo Monkey
   rotate: false
-  xy: 1115, 696
+  xy: 1690, 970
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Scribe
+  rotate: false
+  xy: 1798, 970
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Sniper Monkey
   rotate: false
-  xy: 1223, 696
+  xy: 1590, 862
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Spectre
   rotate: false
-  xy: 536, 252
+  xy: 1698, 862
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Spike Monkey
   rotate: false
-  xy: 644, 252
+  xy: 1698, 754
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Spike-o-pult
   rotate: false
-  xy: 752, 252
+  xy: 1806, 862
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Super Badnik
   rotate: false
-  xy: 968, 244
+  xy: 1914, 862
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Tack Shooter
   rotate: false
-  xy: 1568, 1600
+  xy: 1914, 754
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Tack Sprayer
   rotate: false
-  xy: 1676, 1600
+  xy: 1664, 646
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Technological Terror
   rotate: false
-  xy: 1784, 1600
+  xy: 1664, 538
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Warlord
+  rotate: false
+  xy: 908, 20
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Crusader
   rotate: false
-  xy: 575, 792
+  xy: 1786, 1834
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Kavkhan
   rotate: false
-  xy: 4, 186
+  xy: 1266, 1091
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitPromotionIcons/[Housecarl] ability
   rotate: false
-  xy: 1115, 588
+  xy: 1772, 538
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
