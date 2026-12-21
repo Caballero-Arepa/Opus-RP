@@ -7,14 +7,17 @@
 	},
 	{
 		"name": "Phalanx",
+		"unitType": "Sword",
 		"uniqueTo": "HyperRed",
 	},
 	{
 		"name": "Atalist",
+		"unitType": "Archery",
 		"uniqueTo": "Puppyface",
 	},
 	{
 		"name": "Grove Keeper",
+		"unitType": "Civilian",
 		"uniqueTo": "OSpin",
 	},
 	{
@@ -33,6 +36,7 @@
 	},
 	{
 		"name": "Cliathairi",
+		"unitType": "Sword",
 		"uniqueTo": "Fanat",
 	},
 
