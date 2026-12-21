@@ -1,5 +1,39 @@
 [
 	//Uniques
+	{
+		"name": "Dromon",
+		"uniqueTo": "Gandalf",
+	},
+	{
+		"name": "Phalanx",
+		"uniqueTo": "HyperRed",
+	},
+	{
+		"name": "Atalist",
+		"uniqueTo": "Puppyface",
+	},
+	{
+		"name": "Grove Keeper",
+		"uniqueTo": "OSpin",
+	},
+	{
+		"name": "Leviathus",
+		"unitType": "Ranged Water",
+		"uniqueTo": "Phantom",
+		"replaces": "Trireme",
+		"movement": 4,
+		"strength": 8,
+		"rangedStrength": 10,
+		"cost": 56,
+		"requiredTech": "Sailing",
+		"uniques": ["Cannot enter ocean tiles", "[+50]% Strength <vs [Water] units>"],
+		"upgradesTo": "Galleass",
+		"obsoleteTech": "Astronomy",
+	},
+	{
+		"name": "Cliathairi",
+		"uniqueTo": "Fanat",
+	},
 
 	//New
 
