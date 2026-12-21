@@ -1,4 +1,18 @@
 [
+	//Uniques
+	{
+		"name": "Yam Farm",
+		"uniqueTo": "Belias",
+	},
+	{
+		"name": "Vigilance Post",
+		"uniqueTo": "Doubloon",
+	},
+	{
+		"name": "Polder",
+		"uniqueTo": "Darko",
+	},
+	//Change
   {
 		"name": "Plantation",
 		"turnsToBuild": 6,
