@@ -180,7 +180,8 @@
 		"[Land] units gain the [Crusader] promotion",
 		"Gain a free [Shrine] [in capital]",
 		"Gain a free [Shrine] [in all cities] <after discovering [Philosophy]>",
-		"Gain a free [Temple] [in all cities] <after discovering [Education]>"
+		"Gain a free [Temple] [in all cities] <after discovering [Education]>",
+		"[+2 Faith] from [Monument]",
 	],
 
 	"cities": [
