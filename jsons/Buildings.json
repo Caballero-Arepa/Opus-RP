@@ -366,5 +366,34 @@
 			"Discover [Archery]"
 		]
 	},
+	//Unique
+	{
+		"name": "Banana Corporation",
+		"uniqueTo": "Eggy",
+	},
+	{
+		"name": "Nomadic Herd",
+		"uniqueTo": "Firelord",
+	},
+	{
+		"name": "Smeltery",
+		"uniqueTo": "Really",
+	},
+	{
+		"name": "Llama Farm",
+		"uniqueTo": "Ravignir",
+	},
+	{
+		"name": "Llama Farm",
+		"uniqueTo": "Luis",
+	},
+	{
+		"name": "Baray",
+		"uniqueTo": "Clementine",
+	},
+	{
+		"name": "Burial Tomb",
+		"uniqueTo": "Tycer",
+	},
 	//temp
 ]
