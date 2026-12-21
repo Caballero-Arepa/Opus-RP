@@ -136,7 +136,7 @@
 		"uniqueName": "Weathering the storm",
 		"uniques": ["[+25]% Strength <for [Wounded] units>",
 			"[+1 Food] from [Plantation] tiles",
-			"[+1 Happiness] from [Barracks]",
+			"[+1 Happiness] from every [Barracks]",
 			
 			"[Warrior] units gain the [Cover I] promotion <when number of [turns] is less than [32]> <hidden from users>",
 			"[Scout] units gain the [Cover I] promotion <when number of [turns] is less than [32]> <hidden from users>",
@@ -182,7 +182,7 @@
 		"Gain a free [Shrine] [in capital]",
 		"Gain a free [Shrine] [in all cities] <after discovering [Philosophy]>",
 		"Gain a free [Temple] [in all cities] <after discovering [Education]>",
-		"[+2 Faith] from [Monument]",
+		"[+2 Faith] from every [Monument]",
 	],
 
 	"cities": [
