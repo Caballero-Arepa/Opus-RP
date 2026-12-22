@@ -135,7 +135,7 @@
 		"startBias": ["Jungle"],
 		"uniqueName": "Weathering the storm",
 		"uniques": ["[+25]% Strength <for [Wounded] units>",
-			"[+1 Food] from [Plantation] tiles",
+			"[+1 Food] from every [Plantation]",
 			"[+1 Happiness] from every [Barracks]",
 			
 			"[Warrior] units gain the [Cover I] promotion <when number of [turns] is less than [32]> <hidden from users>",
@@ -257,6 +257,7 @@
 		"uniques": [
 			"[+1 Faith] [in all cities] <before the [Medieval era]>",
 			"Triggers a [Vainamoinen's winter] event <upon turn start> <after turn number [33]> <once>",
+			"[5]% Food is carried over after population increases [in all cities] <hidden from users>"
 		],
 
 		"cities": ["Helsinki","Espoo","Tampere","Vantaa","Turku","Oulu","Lahti","Kuopio","Jyvaeskylae","Pori","Lappeenranta","Vaasa","Kotka","Joensuu","Haemeenlinna","Porvoo","Mikkeli","Hyvinge","Jaevenpaeae","Nurmijaervi","Rauma","Mellunkylae","Lohja","Vuosaari","Kokkola",
@@ -334,7 +335,7 @@
 		"uniqueName": "Monkey Business",
 		"uniques": [
       "[+2 Production, +2 Gold] from [Bananas] tiles [in all cities]",
-      "[+1 Production, +1 Culture, +1 Food] from [All] tiles [in all cities] <with [1] to [6] neighboring [Bananas] tiles> <in [Improvement] tiles>"
+      "[+1 Production, +1 Culture, +1 Food] from [All] tiles [in all cities] <in [Improvement] tiles> <with [1] to [6] neighboring [Bananas] tiles>"
     ],
 		"cities": [
       "Monkey Central", "Monkey City", "Monkey Town", "Monkey Village", "Monkey Hamlet",

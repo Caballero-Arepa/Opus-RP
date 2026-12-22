@@ -64,7 +64,7 @@
 		"turnsToBuild": 6,
 		"techRequired": "Engineering",
     "gold": 1,
-		"uniques": ["[+2 Food, +1 Gold] <in [unowned] tiles>",
+		"uniques": ["[+2 Food, +1 Gold] <in [Unowned] tiles>",
       "Can be built outside your borders", "Gives a defensive bonus of [10]%"],
 	},
 	{

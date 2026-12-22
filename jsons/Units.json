@@ -53,12 +53,12 @@
 		"uniques": [
 			"Takes your religion over the one in their birth city",
 			"Prevents spreading of religion to the city it is next to",
-			"Can [Remove Foreign religions from your own cities] [1] times",
+			"Can remove other religions from cities <in [Friendly] tiles> <once> <after which this unit is consumed>",
 			"Can be purchased with [Faith] [in all cities]",
-			"Can construct [Sacred altar] <if it hasn't used other actions yet>",
+            		"Can instantly construct a [Sacred altar] improvement <by consuming this unit> <if it hasn't used other actions yet>",
 			"Invisible to non-adjacent units <in [Forest] tiles>",
 			"Invisible to non-adjacent units <in [Highlands] tiles>",
-			"[+1] Sight", "Hidden when religion is disabled", "Unbuildable", "Religious Unit"
+			"[+1] Sight", "Only available <when religion is enabled>", "Unbuildable", "Religious Unit"
 		],
 		"movement": 3,
 	},
