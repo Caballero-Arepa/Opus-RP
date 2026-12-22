@@ -1,1 +1,19 @@
-{"constants":{"maxXPfromBarbarians":150,"minimalCityDistance":0,"minimalCityDistanceOnDifferentContinents":1,"baseCityBombardRange":1,"cityExpandRange":1,"pantheonGrowth":2,"minimumWarDuration":1,"maxImprovementTechErasForward":1},"modUrl":"https://github.com/Caballero-Arepa/Opus-RP","author":"Caballero-Arepa","lastUpdated":"2026-12-22T00:04:31Z","modSize":15607,"topics":["unciv-mod","unciv-mod-fun"],"uniques":["Can trade civilization introductions for [100] Gold","Allow raze capital","Allow raze holy city"]}
+{
+  "constants":{
+    "maxXPfromBarbarians":150,
+    "minimalCityDistance":0,
+    "minimalCityDistanceOnDifferentContinents":1,
+    "baseCityBombardRange":1,
+    "cityExpandRange":1,
+    "pantheonGrowth":2,
+    "minimumWarDuration":1,
+    "maxImprovementTechErasForward":1
+  },
+  "modUrl":"https://github.com/Caballero-Arepa/Opus-RP",
+  "author":"Caballero-Arepa",
+  "topics":["unciv-mod","unciv-mod-fun"],
+  "uniques":[
+    "Can trade civilization introductions for [100] Gold","Allow raze capital","Allow raze holy city",
+    "Mod requires [Civ V - Gods & Kings]", "Mod requires [Medieval Civilizations]"
+  ]
+}
