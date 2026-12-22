@@ -5,8 +5,19 @@
     "choices": [
       {
       "text": "The worst of the winter seems now behind us.",
-      "uniques": ["[5]% Food is carried over after population increases [in all cities]", "Gain [60] [Culture]"],
+      "uniques": ["Gain [60] [Culture]"],
       }
         ]
+  },
+  {
+    "name": "Darko boost I",
+    "choices": [{"text": "Discover Sailing",
+      "uniques": ["Discover [Sailing]"]
+    }]
+  },
+  {
+    "name": "Tycer boost I",
+    "choices": [{"text": "Protect the seas again",
+    "uniques": ["Gain control over [Fish] tiles in a [3]-tile radius <in [Capital] cities>","Gain control over [Coral] tiles in a [3]-tile radius <in [Capital] cities>"]}]
   }
 ]

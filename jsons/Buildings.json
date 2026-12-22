@@ -369,31 +369,97 @@
 	//Unique
 	{
 		"name": "Banana Corporation",
+		"replaces": "Ironworks",
 		"uniqueTo": "Eggy",
+		"cost": 125,
+		"production": 0,
+		"culture": 1,
+		"isNationalWonder": true,
+		"uniques": [
+			"Will not be displayed in Civilopedia",
+			"[+100]% Yield from every [Bananas] <in tiles without [Great Improvement]>",
+			"Only available <if [Aqueduct] is constructed in all [non-[Puppeted]] cities>",
+			"Cost increases by [30] per owned city"
+		],
+		"requiredTech": "Machinery"
 	},
 	{
 		"name": "Nomadic Herd",
+		"replaces": "Stable",
 		"uniqueTo": "Firelord",
+		"maintenance": 1,
+		"cost": 50,
+		"hurryCostModifier": 25,
+		"uniques": [
+			"Will not be displayed in Civilopedia",
+			"Comment [Unlocked at Animal Husbandry]",
+			"[+1 Food, +1 Production] from [Cattle] tiles [in this city] <in [{unimproved} {Cattle}] tiles>",
+			"[+1 Food, +1 Production] from [Horses] tiles [in this city] <in [{unimproved} {Horses}] tiles>",
+			"[+1 Food, +1 Production] from [Sheep] tiles [in this city] <in [{unimproved} {Sheep}] tiles>",
+			"[+1 Food, +1 Production] from [Cattle] tiles [in this city] <in [{Encampment} {Cattle}] tiles>",
+			"[+1 Food, +1 Production] from [Horses] tiles [in this city] <in [{Encampment} {Horses}] tiles>",
+			"[+1 Food, +1 Production] from [Sheep] tiles [in this city] <in [{Encampment} {Sheep}] tiles>"
+		],
+		"requiredTech": "Animal Husbandry"
 	},
 	{
 		"name": "Smeltery",
+        "replaces": "Forge",
 		"uniqueTo": "Really",
-	},
+        "maintenance": 1,
+		"production": 1,
+        "hurryCostModifier": 25,
+        "requiredTech": "Iron Working",
+        "uniques": [
+			"Will not be displayed in Civilopedia",
+			"Provides [2] [Iron]","[+15]% Production when constructing [Spaceship part] units [in this city]",
+			"[+15]% Production when constructing [Land] units [in this city]",
+			"[+1 Production] from [Iron] tiles [in this city]"
+		]
+    },
 	{
 		"name": "Llama Farm",
-		"uniqueTo": "Ravignir",
-	},
-	{
-		"name": "Llama Farm",
-		"uniqueTo": "Luis",
+		"replaces": "Water Mill",
+			//This should work, even though it's not in the mod documentation
+		"uniqueTo": "LLF",
+		"food": 2,
+		"production": 1,
+		"uniques": [
+			"Will not be displayed in Civilopedia",
+			"Must be next to [Mountain]","[+2 Food, +2 Production] from [Mountain] tiles [in this city]"
+		],
+		"hurryCostModifier": 25,
+		"maintenance": 2,
+		"requiredTech": "The Wheel"
 	},
 	{
 		"name": "Baray",
+		"replaces": "Temple",
 		"uniqueTo": "Clementine",
+		"faith": 2,
+		"food": 2,
+		"requiredBuilding": "Shrine",
+		"maintenance": 2,
+		"hurryCostModifier": 25,
+		"requiredTech": "Philosophy",
+		"uniques": [
+			"Will not be displayed in Civilopedia",
+			"Destroyed when the city is captured"
+		]
 	},
 	{
 		"name": "Burial Tomb",
+		"replaces": "Temple",
 		"uniqueTo": "Tycer",
+		"maintenance": 0,
+		"uniques": [
+			"Will not be displayed in Civilopedia",
+			"[+100]% Gold given to enemy if city is captured <in this city>"
+		],
+		"faith": 2,
+		"happiness": 2,
+		"requiredBuilding": "Shrine",
+		"hurryCostModifier": 25,
+		"requiredTech": "Philosophy"
 	},
-	//temp
 ]

@@ -312,7 +312,7 @@
             "City-State Influence recovers at twice the normal rate",
             "When declaring friendship, both parties gain a [+5]% boost to great person generation",
             "[-100]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [2]>",
-            "[+1 Happiness] from every [Amphitheather]"
+            "[+1 Happiness] from every [Amphitheater]"
         ],
         "policies": [
             {
