@@ -335,7 +335,8 @@
     	"uniqueTo": "Belias",
 		"faith": 1,
 		"cost": 0,
-		"uniques": ["Must be next to [Lakes]","Automatically built in all cities where it is buildable","Destroyed when the city is captured","Unsellable","Will not be displayed in Civilopedia"]
+		"uniques": ["Must be next to [Lakes]","Automatically built in all cities where it is buildable","Destroyed when the city is captured","Unsellable","Will not be displayed in Civilopedia",
+		            "[+2 Production] <before turn number [64]>","[+10]% Production when constructing [Military] units [in this city] <before turn number [58]>"]
 	},
 	{
 		"name": "Water City",
@@ -353,6 +354,14 @@
 			"Only available <within [2] tiles of a [Water]> <within [2] tiles of a [Vegetation]>",
 			"[+20]% growth [in this city] <before turn number [34]>"
 		]
+	},
+	{
+		"name": "Free Worker",
+    	"uniqueTo": "Belias",
+		"cost": 0,
+		"uniques": [
+			"Destroyed when the city is captured","Unsellable","Will not be displayed in Civilopedia",
+			"Free [Worker] appears","Gain [24] [Faith]"]
 	},
 	{
 		"name": "Free Warrior",
