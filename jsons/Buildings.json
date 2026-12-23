@@ -334,6 +334,7 @@
 		"name": "Lake City",
     	"uniqueTo": "Belias",
 		"faith": 1,
+		"production":2,
 		"cost": 0,
 		"uniques": ["Must be next to [Lakes]","Automatically built in all cities where it is buildable","Destroyed when the city is captured","Unsellable","Will not be displayed in Civilopedia"]
 	},
