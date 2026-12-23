@@ -355,6 +355,13 @@
 		]
 	},
 	{
+		"name": "Free Worker",
+    	"uniqueTo": "Belias",
+		"cost": 0,
+		"uniques": [
+			"Destroyed when the city is captured","Unsellable","Will not be displayed in Civilopedia",
+			"Free [Worker] appears",
+	{
 		"name": "Free Warrior",
     	"uniqueTo": "HyperRed",
 		"cost": 0,
