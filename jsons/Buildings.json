@@ -334,9 +334,9 @@
 		"name": "Lake City",
     	"uniqueTo": "Belias",
 		"faith": 1,
-		"production":2,
 		"cost": 0,
-		"uniques": ["Must be next to [Lakes]","Automatically built in all cities where it is buildable","Destroyed when the city is captured","Unsellable","Will not be displayed in Civilopedia"]
+		"uniques": ["Must be next to [Lakes]","Automatically built in all cities where it is buildable","Destroyed when the city is captured","Unsellable","Will not be displayed in Civilopedia",
+		            "[+2 Production] <before turn number [64]>","[+10]% Production when constructing [Military] units [in this city] <before turn number [58]>"]
 	},
 	{
 		"name": "Water City",
@@ -361,7 +361,8 @@
 		"cost": 0,
 		"uniques": [
 			"Destroyed when the city is captured","Unsellable","Will not be displayed in Civilopedia",
-			"Free [Worker] appears",
+			"Free [Worker] appears","Gain [24] [Faith]"]
+	},
 	{
 		"name": "Free Warrior",
     	"uniqueTo": "HyperRed",
