@@ -1,15 +1,5 @@
 [
   {
-    "name": "Vainamoinen's winter",
-    "text": "Vainamoinen is back in the drivers seat.",
-    "choices": [
-      {
-      "text": "The worst of the winter seems now behind us.",
-      "uniques": ["Gain [60] [Culture]"],
-      }
-        ]
-  },
-  {
     "name": "Darko boost I",
     "choices": [{"text": "Discover Sailing",
       "uniques": ["Discover [Sailing]"]
