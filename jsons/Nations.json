@@ -256,7 +256,6 @@
 		"uniqueName": "Worship of the Old Gods",
 		"uniques": [
 			"[+1 Faith] [in all cities] <before the [Medieval era]>",
-			"Triggers a [Vainamoinen's winter] event <upon turn start> <after turn number [33]> <once>",
 			"[5]% Food is carried over after population increases [in all cities] <hidden from users>"
 		],
 
