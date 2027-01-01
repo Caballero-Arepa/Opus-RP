@@ -184,8 +184,8 @@
 		"Gain a free [Temple] [in all cities] <after discovering [Education]>",
 		"[+2 Faith] from every [Monument] <hidden from users>",
 		"Provides [1] [Copper] <in [in capital] cities>",
-		"[+2 Gold] <in [in capital] cities> <hidden from users>”,
-	    "[+2 Production] from every [City center] <when number of [turns] is less than [52]> <hidden from users>”,
+		"[+2 Gold] <in [in capital] cities> <hidden from users>",
+	    "[+2 Production] from every [City center] <when number of [turns] is less than [52]> <hidden from users>",
 	]
 
 	"cities": [
